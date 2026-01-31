@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Oi! Eu sou a Mari
 
-<!--
-**marisn17/marisn17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho formação em **Matemática** e estou em **transição para a área de Dados**, com foco em análise, automação e visualização de informações.
 
-Here are some ideas to get you started:
+Atuo com **Python, Pandas, APIs e Power BI**, desenvolvendo projetos que transformam dados brutos em insights para tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 Projeto em destaque
+
+🔹 **Zabbix Alerts & Triggers Dashboard**  
+Pipeline de dados para análise de alertas utilizando Zabbix API, Python e Power BI.
+
+👉 https://github.com/marisn17/zabbix-alerts-dashboard
